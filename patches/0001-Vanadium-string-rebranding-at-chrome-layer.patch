@@ -1235,7 +1235,7 @@ index f785dc983be95..59a88e52529be 100644
  <translation id="5746204836956568669">¿Quieres agrupar <ph name="NUMBER_OF_TABS" /> pestañas para trabajar más rápido?</translation>
  <translation id="5773295109010386583">Cerrar automáticamente los elementos inactivos</translation>
 diff --git a/chrome/android/features/tab_ui/java/strings/translations/android_chrome_tab_ui_strings_es.xtb b/chrome/android/features/tab_ui/java/strings/translations/android_chrome_tab_ui_strings_es.xtb
-index 62f25fe9a7bae..1f6e08d8ba6f8 100644
+index 3fe93027a9c3d..d312df5a99258 100644
 --- a/chrome/android/features/tab_ui/java/strings/translations/android_chrome_tab_ui_strings_es.xtb
 +++ b/chrome/android/features/tab_ui/java/strings/translations/android_chrome_tab_ui_strings_es.xtb
 @@ -4,7 +4,7 @@
@@ -124346,7 +124346,7 @@ index 3ad618baa9945..b57694ec1b818 100644
  <translation id="998747458861718449">Yoxlayın</translation>
  <translation id="998852291477823323">Əməliyyata konfiqurasiya edilmiş siyasətlər tərəfindən icazə verilmədi.</translation>
 diff --git a/chrome/app/resources/generated_resources_be.xtb b/chrome/app/resources/generated_resources_be.xtb
-index f3b01e4447814..edfd9de4c502c 100644
+index 6207b55ac52a7..1dc285d14bae5 100644
 --- a/chrome/app/resources/generated_resources_be.xtb
 +++ b/chrome/app/resources/generated_resources_be.xtb
 @@ -67,7 +67,7 @@
@@ -134126,7 +134126,7 @@ index 55db6774f667b..db26bfeabfecb 100644
  <translation id="998747458861718449">I&amp;nspecciona</translation>
  <translation id="998852291477823323">Les polítiques configurades no han permès l'acció.</translation>
 diff --git a/chrome/app/resources/generated_resources_cs.xtb b/chrome/app/resources/generated_resources_cs.xtb
-index 4c6cfd89c987d..2096cac364f13 100644
+index 54ea9f42773f7..76c26ab69c179 100644
 --- a/chrome/app/resources/generated_resources_cs.xtb
 +++ b/chrome/app/resources/generated_resources_cs.xtb
 @@ -97,7 +97,7 @@
@@ -179918,7 +179918,7 @@ index 4b2cc3187681a..d3d13d089b751 100644
  <translation id="998747458861718449">S&amp;koða</translation>
  <translation id="998852291477823323">Stillingar reglnanna leyfðu ekki aðgerðina.</translation>
 diff --git a/chrome/app/resources/generated_resources_it.xtb b/chrome/app/resources/generated_resources_it.xtb
-index bca14f7803ddc..642ade484678b 100644
+index 0e038d7a4bcdf..dcee461dde2cc 100644
 --- a/chrome/app/resources/generated_resources_it.xtb
 +++ b/chrome/app/resources/generated_resources_it.xtb
 @@ -67,7 +67,7 @@
@@ -218758,7 +218758,7 @@ index 701ebd7c93871..38fab85a38ccb 100644
  <translation id="998747458861718449">निरीक्षण गर्नुहोस्</translation>
  <translation id="998852291477823323">कन्फिगर गरिएका नीतिहरूका कारण यो कार्य गर्न सकिएन।</translation>
 diff --git a/chrome/app/resources/generated_resources_nl.xtb b/chrome/app/resources/generated_resources_nl.xtb
-index dcf05aaf65fa0..f6a2d93acb1c4 100644
+index e40986c2de0b4..8a5bba57515da 100644
 --- a/chrome/app/resources/generated_resources_nl.xtb
 +++ b/chrome/app/resources/generated_resources_nl.xtb
 @@ -67,7 +67,7 @@
@@ -252838,7 +252838,7 @@ index 50f85751d105f..3aaec79b349d0 100644
  <translation id="998747458861718449">Kagua</translation>
  <translation id="998852291477823323">Kitendo hakikuruhusiwa na sera zilizowekwa.</translation>
 diff --git a/chrome/app/resources/generated_resources_ta.xtb b/chrome/app/resources/generated_resources_ta.xtb
-index 988bbde0418d3..702ca06b55ca0 100644
+index f4a0c332dfa27..fc4a69ce9b650 100644
 --- a/chrome/app/resources/generated_resources_ta.xtb
 +++ b/chrome/app/resources/generated_resources_ta.xtb
 @@ -97,7 +97,7 @@
@@ -293669,7 +293669,7 @@ index debc640b9f13d..bcea122ebefbb 100644
  </translationbundle>
 \ No newline at end of file
 diff --git a/chrome/app/resources/google_chrome_strings_de.xtb b/chrome/app/resources/google_chrome_strings_de.xtb
-index e75a6eb3a2102..f0ce33f661955 100644
+index abb6f400b6926..cf873e3f3e4e5 100644
 --- a/chrome/app/resources/google_chrome_strings_de.xtb
 +++ b/chrome/app/resources/google_chrome_strings_de.xtb
 @@ -1,63 +1,63 @@
@@ -294391,11 +294391,11 @@ index e75a6eb3a2102..f0ce33f661955 100644
 +<translation id="521447420733633466">Auf gemeinsam genutzten Geräten können die verschiedenen Nutzer separat surfen und Vanadium jeweils nach ihren Wünschen einrichten</translation>
  <translation id="5234764350956374838">Schließen</translation>
 -<translation id="5239627039202700673">Du kannst Chrome jederzeit nutzen, wenn du in Nachrichten, Dokumenten und anderen Apps auf Links tippst</translation>
--<translation id="524751727772074981">Mit Gemini in Chrome zu allem, was du siehst, Fragen stellen</translation>
+-<translation id="524751727772074981">Mit Gemini in Chrome zu allem Fragen stellen</translation>
 -<translation id="5251420635869119124">Gastnutzer können Chrome verwenden, ohne Daten zu hinterlassen.</translation>
 -<translation id="5271833978500241046">Skills zusammen mit anderen Gemini-Funktionen in Chrome verwenden</translation>
 +<translation id="5239627039202700673">Du kannst Vanadium jederzeit nutzen, wenn du in Nachrichten, Dokumenten und anderen Apps auf Links tippst</translation>
-+<translation id="524751727772074981">Mit Gemini in Vanadium zu allem, was du siehst, Fragen stellen</translation>
++<translation id="524751727772074981">Mit Gemini in Vanadium zu allem Fragen stellen</translation>
 +<translation id="5251420635869119124">Gastnutzer können Vanadium verwenden, ohne Daten zu hinterlassen.</translation>
 +<translation id="5271833978500241046">Skills zusammen mit anderen Gemini-Funktionen in Vanadium verwenden</translation>
  <translation id="5286907366254680517">Erkannt</translation>
@@ -309414,7 +309414,7 @@ index ec39dda4792b5..9942a4fe2a4d1 100644
  </translationbundle>
 \ No newline at end of file
 diff --git a/chrome/app/resources/google_chrome_strings_fr.xtb b/chrome/app/resources/google_chrome_strings_fr.xtb
-index ffa539979bedc..82a55218dfe19 100644
+index 7b666e796fb45..ac7ad6488faff 100644
 --- a/chrome/app/resources/google_chrome_strings_fr.xtb
 +++ b/chrome/app/resources/google_chrome_strings_fr.xtb
 @@ -1,64 +1,64 @@
@@ -310136,11 +310136,11 @@ index ffa539979bedc..82a55218dfe19 100644
 +<translation id="521447420733633466">Si vous partagez un appareil avec vos proches, ceux-ci peuvent configurer Vanadium selon leurs préférences et naviguer sur le Web de façon indépendante.</translation>
  <translation id="5234764350956374838">Ignorer</translation>
 -<translation id="5239627039202700673">Utilisez Chrome chaque fois que vous cliquez sur des liens dans des messages, des documents et d'autres applis</translation>
--<translation id="524751727772074981">Posez une question là où vous êtes avec Gemini dans Chromium</translation>
+-<translation id="524751727772074981">Posez vos questions à Gemini dans Chrome sans changer de page</translation>
 -<translation id="5251420635869119124">Les invités peuvent utiliser Chrome sans laisser aucune trace.</translation>
 -<translation id="5271833978500241046">Utilisez-les avec d'autres fonctionnalités Gemini dans Chrome</translation>
 +<translation id="5239627039202700673">Utilisez Vanadium chaque fois que vous cliquez sur des liens dans des messages, des documents et d'autres applis</translation>
-+<translation id="524751727772074981">Posez une question là où vous êtes avec Gemini dans Vanadium</translation>
++<translation id="524751727772074981">Posez vos questions à Gemini dans Vanadium sans changer de page</translation>
 +<translation id="5251420635869119124">Les invités peuvent utiliser Vanadium sans laisser aucune trace.</translation>
 +<translation id="5271833978500241046">Utilisez-les avec d'autres fonctionnalités Gemini dans Vanadium</translation>
  <translation id="5286907366254680517">Détecté</translation>
@@ -410516,7 +410516,7 @@ index 693fc04f8da49..6ee47c939fdc3 100644
  <translation id="963246339335003378">Åbn Jobliste</translation>
  <translation id="966337994629449077">Du er logget ind som <ph name="FROM_EMAIL" />.\n\nHvis du vil fortsætte på din computer, skal du skifte til <ph name="TO_EMAIL" />. Du får adgangskoder, bogmærker m.m. fra denne konto.</translation>
 diff --git a/chrome/browser/ui/android/strings/translations/android_chrome_strings_de.xtb b/chrome/browser/ui/android/strings/translations/android_chrome_strings_de.xtb
-index 3350707fe1cfd..75f9513054a55 100644
+index e0376ab59cd9f..2381273ccb64e 100644
 --- a/chrome/browser/ui/android/strings/translations/android_chrome_strings_de.xtb
 +++ b/chrome/browser/ui/android/strings/translations/android_chrome_strings_de.xtb
 @@ -12,7 +12,7 @@
@@ -410705,8 +410705,8 @@ index 3350707fe1cfd..75f9513054a55 100644
  <translation id="200114059308480249">Umgebenden Text in Google-Suchanfragen einschließen?</translation>
  <translation id="2004096469149679223"><ph name="TAB_TITLE" />, angepinnter, stummgeschalteter Inkognitotab</translation>
  <translation id="2021896219286479412">Vollbild-Steuerelemente</translation>
--<translation id="2022369817198611683">Das Beste von Gemini direkt über die Chrome-Symbolleiste. Zum Anpassen lange drücken.</translation>
-+<translation id="2022369817198611683">Das Beste von Gemini direkt über die Vanadium-Symbolleiste. Zum Anpassen lange drücken.</translation>
+-<translation id="2022369817198611683">Mit der Chrome-Symbolleiste kannst du Gemini optimal nutzen (zum Anpassen gedrückt halten).</translation>
++<translation id="2022369817198611683">Mit der Vanadium-Symbolleiste kannst du Gemini optimal nutzen (zum Anpassen gedrückt halten).</translation>
  <translation id="2024195579772565064">Suchmaschine löschen</translation>
  <translation id="2029669011553795746">Opt-in für Benachrichtigungen mit Tipps halb geöffnet</translation>
  <translation id="2038563949887743358">"Desktopversion ansehen" aktivieren</translation>
@@ -416155,7 +416155,7 @@ index 9282b7e82fbae..4a23ea4dcf3ee 100644
  <translation id="963246339335003378">Abrir el Administrador de tareas</translation>
  <translation id="966337994629449077">Accediste como <ph name="FROM_EMAIL" />.\n\nPara continuar desde tu computadora, cambia a <ph name="TO_EMAIL" />. Obtendrás las contraseñas, los favoritos y otros datos de esta cuenta.</translation>
 diff --git a/chrome/browser/ui/android/strings/translations/android_chrome_strings_es.xtb b/chrome/browser/ui/android/strings/translations/android_chrome_strings_es.xtb
-index 65a9eb2514e98..0246ba5de6a73 100644
+index abfaabd990af8..d59ff3fda41fb 100644
 --- a/chrome/browser/ui/android/strings/translations/android_chrome_strings_es.xtb
 +++ b/chrome/browser/ui/android/strings/translations/android_chrome_strings_es.xtb
 @@ -12,7 +12,7 @@
@@ -417143,8 +417143,8 @@ index 65a9eb2514e98..0246ba5de6a73 100644
  <translation id="7020741890149022655">Añadir a lista de lectura <ph name="BEGIN_NEW" />Nuevo<ph name="END_NEW" /></translation>
  <translation id="7022756207310403729">Abrir en el navegador</translation>
  <translation id="7029809446516969842">Contraseñas</translation>
--<translation id="7037994709569287156">Establecer Chrome como navegador predeterminado</translation>
-+<translation id="7037994709569287156">Establecer Vanadium como navegador predeterminado</translation>
+-<translation id="7037994709569287156">Establecer Chrome como predeterminado</translation>
++<translation id="7037994709569287156">Establecer Vanadium como predeterminado</translation>
  <translation id="7053256416619638731">Refuerza tus contraseñas en este dispositivo</translation>
  <translation id="7053983685419859001">Bloquear</translation>
  <translation id="7054588988317389591">¿Obtener descripciones de imágenes?</translation>
@@ -473813,7 +473813,7 @@ index 26cb636155ccd..eef6830ea8617 100644
  <translation id="963246339335003378">Deschide managerul de activități</translation>
  <translation id="966337994629449077">Te-ai conectat ca <ph name="FROM_EMAIL" />.\n\nPentru a continua de pe computer, treci la <ph name="TO_EMAIL" />. Vei accesa parolele, marcajele și alte date din acest cont.</translation>
 diff --git a/chrome/browser/ui/android/strings/translations/android_chrome_strings_ru.xtb b/chrome/browser/ui/android/strings/translations/android_chrome_strings_ru.xtb
-index 0ccdbe107f3b7..0c4bdb25ee21d 100644
+index 6fd1172aa17ac..36a250fc729a7 100644
 --- a/chrome/browser/ui/android/strings/translations/android_chrome_strings_ru.xtb
 +++ b/chrome/browser/ui/android/strings/translations/android_chrome_strings_ru.xtb
 @@ -12,7 +12,7 @@
@@ -473998,8 +473998,8 @@ index 0ccdbe107f3b7..0c4bdb25ee21d 100644
  <translation id="200114059308480249">Учитывать контекст в поиске Google?</translation>
  <translation id="2004096469149679223">Закрепленная вкладка инкогнито "<ph name="TAB_TITLE" />" с отключенным звуком</translation>
  <translation id="2021896219286479412">Настройки полноэкранного режима</translation>
--<translation id="2022369817198611683">Лучшее от Gemini на панели инструментов Chrome. Нажмите и удерживайте, чтобы настроить.</translation>
-+<translation id="2022369817198611683">Лучшее от Gemini на панели инструментов Vanadium. Нажмите и удерживайте, чтобы настроить.</translation>
+-<translation id="2022369817198611683">Лучшее от Gemini на панели инструментов Chrome. Чтобы настроить, нажмите и удерживайте.</translation>
++<translation id="2022369817198611683">Лучшее от Gemini на панели инструментов Vanadium. Чтобы настроить, нажмите и удерживайте.</translation>
  <translation id="2024195579772565064">Удалить поисковую систему?</translation>
  <translation id="2029669011553795746">Нижний экран с предложением включить уведомления открыт наполовину</translation>
  <translation id="2038563949887743358">Включить полную версию сайта</translation>
@@ -495820,7 +495820,7 @@ index 24420e8fed255..64b3be23bd51f 100644
  <translation id="963246339335003378">Mở Trình quản lý tác vụ</translation>
  <translation id="966337994629449077">Bạn đã đăng nhập bằng tài khoản <ph name="FROM_EMAIL" />.\n\nĐể tiếp tục trên máy tính, hãy chuyển sang tài khoản <ph name="TO_EMAIL" />. Bạn có thể sử dụng mật khẩu, dấu trang và nhiều dữ liệu khác từ tài khoản này.</translation>
 diff --git a/chrome/browser/ui/android/strings/translations/android_chrome_strings_zh-CN.xtb b/chrome/browser/ui/android/strings/translations/android_chrome_strings_zh-CN.xtb
-index 92460205c04c8..a86a6c9270c27 100644
+index fc2fb5ab30b22..5cbfe301c8cee 100644
 --- a/chrome/browser/ui/android/strings/translations/android_chrome_strings_zh-CN.xtb
 +++ b/chrome/browser/ui/android/strings/translations/android_chrome_strings_zh-CN.xtb
 @@ -12,7 +12,7 @@
@@ -496046,7 +496046,7 @@ index 92460205c04c8..a86a6c9270c27 100644
 +<translation id="221494669172414749">如果在不设置个人资料锁定的情况下打开 Vanadium，您已保存的密码和付款方式将会从这部车载设备中移除。使用个人资料锁定功能可确保此类数据安全。</translation>
  <translation id="2226826835915474236">未使用的快捷字词</translation>
  <translation id="2227179592712503583">移除推荐内容</translation>
- <translation id="2227444325776770048">以<ph name="USER_FULL_NAME" />的身份继续</translation>
+ <translation id="2227444325776770048">以“<ph name="USER_FULL_NAME" />”的身份继续</translation>
 @@ -332,14 +332,14 @@
  <translation id="2327445548174191329">来自<ph name="DEVICE_NAME" /></translation>
  <translation id="232757965409810352">将页面另存为…</translation>
