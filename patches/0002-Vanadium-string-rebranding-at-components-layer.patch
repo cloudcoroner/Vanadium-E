@@ -7000,7 +7000,7 @@ index e526a9e3f7a26..9076d34f2231c 100644
  <translation id="9182556968660520230">Don't allow sites to play protected content</translation>
  <translation id="927148002081263046">Share a contact</translation>
 diff --git a/components/browser_ui/strings/android/translations/browser_ui_strings_es-419.xtb b/components/browser_ui/strings/android/translations/browser_ui_strings_es-419.xtb
-index 494bf3a9e0527..9d996f8ee93dd 100644
+index 6d1832cbe402c..130bbbafe36fb 100644
 --- a/components/browser_ui/strings/android/translations/browser_ui_strings_es-419.xtb
 +++ b/components/browser_ui/strings/android/translations/browser_ui_strings_es-419.xtb
 @@ -7,19 +7,19 @@
@@ -130644,7 +130644,7 @@ index ec2519ca82f8b..574ab92b5340b 100644
  <translation id="981121421437150478">Hors ligne</translation>
  <translation id="98237783946365638">Enregistrer la carte d'identité en toute sécurité dans Google Portefeuille</translation>
 diff --git a/components/strings/components_strings_fr.xtb b/components/strings/components_strings_fr.xtb
-index 4b5eda0b6b282..72c3f61cd6f0d 100644
+index 0ebddb09f792e..10d14b58304a0 100644
 --- a/components/strings/components_strings_fr.xtb
 +++ b/components/strings/components_strings_fr.xtb
 @@ -11,7 +11,7 @@
@@ -165274,7 +165274,7 @@ index 0f04a7c176af0..baa8aab9ee9f2 100644
  <translation id="981121421437150478">ಆಫ್‌ಲೈನ್</translation>
  <translation id="98237783946365638">Google Wallet ನಲ್ಲಿ ಐಡೆಂಟಿಟಿ ಕಾರ್ಡ್ ಅನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ಸೇವ್ ಮಾಡಿ</translation>
 diff --git a/components/strings/components_strings_ko.xtb b/components/strings/components_strings_ko.xtb
-index a11fc6258e5c3..304711f3541bf 100644
+index ca4848f644e50..bf98ec366901a 100644
 --- a/components/strings/components_strings_ko.xtb
 +++ b/components/strings/components_strings_ko.xtb
 @@ -31,7 +31,7 @@
@@ -204687,7 +204687,7 @@ index 8f4f76f6e58fa..b77b0ab4ec17a 100644
  <translation id="981121421437150478">Off-line</translation>
  <translation id="98237783946365638">Salvar documento de identidade com segurança na Carteira do Google</translation>
 diff --git a/components/strings/components_strings_pt-PT.xtb b/components/strings/components_strings_pt-PT.xtb
-index 16ad8958714cd..e9a313db9f2da 100644
+index a8bfb16b684b6..78519e601b037 100644
 --- a/components/strings/components_strings_pt-PT.xtb
 +++ b/components/strings/components_strings_pt-PT.xtb
 @@ -11,7 +11,7 @@
@@ -206362,7 +206362,7 @@ index 16ad8958714cd..e9a313db9f2da 100644
  <translation id="7374461526650987610">Processadores de protocolos</translation>
 -<translation id="7374733840632556089">Este problema ocorre devido a um certificado que o utilizador ou outra pessoa instalou no dispositivo. Sabe-se que o certificado é usado para monitorizar e intercetar redes e não é considerado fidedigno pelo Chrome. Embora existam alguns casos legítimos para a monitorização, como numa rede escolar ou da empresa, o Chrome quer certificar-se de que o utilizador tem conhecimento da situação, mesmo que não seja possível interrompê-la. A monitorização pode ocorrer em qualquer navegador ou aplicação que aceda à Web.</translation>
 +<translation id="7374733840632556089">Este problema ocorre devido a um certificado que o utilizador ou outra pessoa instalou no dispositivo. Sabe-se que o certificado é usado para monitorizar e intercetar redes e não é considerado fidedigno pelo Vanadium. Embora existam alguns casos legítimos para a monitorização, como numa rede escolar ou da empresa, o Vanadium quer certificar-se de que o utilizador tem conhecimento da situação, mesmo que não seja possível interrompê-la. A monitorização pode ocorrer em qualquer navegador ou aplicação que aceda à Web.</translation>
- <translation id="73750335798090836">Para proteção adicional, use sempre a sua impressão digital, rosto ou outro bloqueio de ecrã quando usar informações confidenciais, como documentos de viagem e de identidade</translation>
+ <translation id="73750335798090836">Para proteção adicional, use sempre a sua impressão digital, cara ou outro bloqueio de ecrã quando usar informações confidenciais, como documentos de viagem e de identidade</translation>
  <translation id="7375532151824574023">{NUM_COOKIES,plural, =0{Nenhum site permitido}=1{1 site permitido}other{# sites permitidos}}</translation>
  <translation id="7375818412732305729">É anexado um ficheiro</translation>
 @@ -3752,7 +3752,7 @@ Detalhes adicionais:
@@ -233976,7 +233976,7 @@ index d9c7dd57c18fa..8a368b7dd6f5d 100644
  <translation id="981121421437150478">ออฟไลน์</translation>
  <translation id="98237783946365638">บันทึกบัตรประจำตัวไว้ใน Google Wallet อย่างปลอดภัย</translation>
 diff --git a/components/strings/components_strings_tr.xtb b/components/strings/components_strings_tr.xtb
-index c2d672e3f8fbb..f7119c596e14b 100644
+index adf23a1a5f4ec..41bbd4ae927cd 100644
 --- a/components/strings/components_strings_tr.xtb
 +++ b/components/strings/components_strings_tr.xtb
 @@ -11,7 +11,7 @@
