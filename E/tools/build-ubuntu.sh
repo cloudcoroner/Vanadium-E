@@ -23,8 +23,7 @@ WORK=${WORK:-$HOME/vanadium-e-build}
 JOBS=${JOBS:-$(nproc)}
 export VANADIUM_E_KEYSTORE=${VANADIUM_E_KEYSTORE:-$HOME/.vanadium-e/vanadium-e.keystore}
 export PATH=$HOME/depot_tools:$PATH
-version=$(sed -n 's/^android_default_version_name = "\(.*\)"/\1/p' "$root/args.gn")
-[[ -n $version ]] || { echo "could not read Chromium version from args.gn"; exit 1; }
+version=$("$root/E/tools/chromium-version.sh") || exit 1
 # Per-version markers, so a finished build of the previous Chromium version never makes a new one skip phases.
 state=$WORK/.state/$version
 

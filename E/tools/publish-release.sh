@@ -49,8 +49,7 @@ commit=$(git rev-parse HEAD)
 git branch -r --contains "$commit" | grep -q 'origin/' || die "HEAD ($commit) is not pushed. Push it so the release points at public source."
 
 # --- version and tag
-version=$(sed -n 's/^android_default_version_name = "\(.*\)"/\1/p' args.gn)
-[[ -n $version ]] || die "could not read Chromium version from args.gn"
+version=$(E/tools/chromium-version.sh) || die "could not determine the Chromium version"
 # What the build should have produced (same arithmetic as build-args.sh):
 #   browser versionName = <chromium version>.<ext_version_increment>   e.g. 156.0.8078.47.0
 #   config  versionCode = <upstream config version> x 100 + E/config-revision   e.g. 22004

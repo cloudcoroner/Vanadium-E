@@ -6,7 +6,7 @@
 # Catches conflicts early; a real build is still the final test. Needs git, curl, python3.
 set -o errexit -o nounset -o pipefail
 root=$(cd "$(dirname "$0")/../.." && pwd)
-version=$(sed -n 's/^android_default_version_name = "\(.*\)"/\1/p' "$root/args.gn")
+version=$("$root/E/tools/chromium-version.sh")
 base=https://chromium.googlesource.com
 work=$(mktemp -d); trap 'rm -rf "$work"' EXIT
 fetch() { # fetch <url> <dest>; 0 = ok, 1 = HTTP 404 (file absent), exits on persistent network errors
