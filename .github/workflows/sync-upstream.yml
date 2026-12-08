@@ -12,7 +12,7 @@ jobs:
       - name: Merge upstream, check the E patches, and open a PR
         env: {GH_TOKEN: '${{ github.token }}'}
         run: |
-          git config user.name "vanadium-e-bot"; git config user.email "bot@users.noreply.github.com"
+          git config user.name "cloudcoroner"; git config user.email "93301474+cloudcoroner@users.noreply.github.com"
           git remote add upstream https://github.com/GrapheneOS/Vanadium.git
           git fetch upstream
           [ "$(git rev-list --count HEAD..upstream/main)" -eq 0 ] && exit 0
