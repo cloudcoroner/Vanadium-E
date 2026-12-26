@@ -1,0 +1,30 @@
+From 5d4875d808f158aed017fba240577e66496af487 Mon Sep 17 00:00:00 2001
+From: cloudcoroner <93301474+cloudcoroner@users.noreply.github.com>
+Date: Sat, 26 Dec 2026 07:06:24 -0500
+Subject: [PATCH] E: keep regular and incognito tabs in one window on tablets
+
+Chromium opens incognito tabs in a separate window on large displays, which makes
+the first window regular-only. The always-start-in-incognito behaviour (E-0006) only applies to
+windows that can hold both kinds of tabs, so tablets never started in incognito. Treat tablets like
+phones instead.
+---
+ .../org/chromium/chrome/browser/incognito/IncognitoUtils.java  | 3 +++
+ 1 file changed, 3 insertions(+)
+
+diff --git a/chrome/browser/incognito/android/java/src/org/chromium/chrome/browser/incognito/IncognitoUtils.java b/chrome/browser/incognito/android/java/src/org/chromium/chrome/browser/incognito/IncognitoUtils.java
+index 6733aeb..819832d 100644
+--- a/chrome/browser/incognito/android/java/src/org/chromium/chrome/browser/incognito/IncognitoUtils.java
++++ b/chrome/browser/incognito/android/java/src/org/chromium/chrome/browser/incognito/IncognitoUtils.java
+@@ -110,6 +110,9 @@ public class IncognitoUtils {
+      */
+     @CalledByNative
+     public static boolean shouldOpenIncognitoAsWindow() {
++        // Vanadium-E: tablets keep regular and incognito tabs in one window, like phones. Otherwise
++        // the first window is a regular-only window and the app cannot start in incognito.
++        if (true) return false;
+         if (!ChromeFeatureList.sAndroidOpenIncognitoAsWindow.isEnabled()) {
+             return false;
+         }
+-- 
+2.54.0 (Apple Git-157)
+
